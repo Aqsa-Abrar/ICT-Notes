@@ -1,0 +1,11 @@
+ICT Class Notes:
+1. Software: Programs that tell a computer what to do.
+   Example: Using MS Word to write an assignment.
+2. Cybersecurity: The practice of protecting computers and data from hackers and other online threats.
+   Example: Using a strong password on my accounts.
+3. Cloud Computing: Using servers on the internet to store data and run services, without installing everything on our own computer.
+   Example: Saving photos in Google Drive and opening them from any phone or laptop.
+4. Operating System: Software that manages the hardware of a computer and allows other programs to run.
+   Example: Windows on a laptop or Android on a phone.
+5. Computer Network: A group of connected computers and devices that share data and resources with each other.
+   Example: Home Wi-Fi connecting mobiles, laptops and a TV to the internet.
