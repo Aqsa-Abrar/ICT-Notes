@@ -9,3 +9,7 @@ ICT Class Notes:
    Example: Windows on a laptop or Android on a phone.
 5. Computer Network: A group of connected computers and devices that share data and resources with each other.
    Example: Home Wi-Fi connecting mobiles, laptops and a TV to the internet.
+6. Database: An organised collection of data that can be stored, searched and updated easily.
+   Example: A university system that stores student records and results.
+7. Artificial Intelligence: Computer systems that can perform tasks that normally need human intelligence, such as learning and understanding language.
+   Example: A chatbot answering questions or a phone's voice assistant.
